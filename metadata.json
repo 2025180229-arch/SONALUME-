@@ -1,0 +1,6 @@
+{
+  "name": "SONALUME",
+  "description": "SONALUME — 3-in-1 Bluetooth Speaker with Built-in White Noise Machine and Bedside Lamp. Sound Better. Sleep Better. Live Brighter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
